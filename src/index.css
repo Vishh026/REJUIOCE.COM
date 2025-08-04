@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: rheadline;
+  src: url("/public/fonts/Rejouice-Headline.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: nb;
+  src: url("/public/fonts/NHaasGroteskDSPro-75Bd.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: rejoy;
+  src: url("/public/fonts/SuisseIntl-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: rejoylight;
+  src: url("/public/fonts/SuisseIntl-Light\ \(1\).ttf");
+}
+
+
+@font-face {
+  font-family: cmed;
+  src: url("/fonts/CircularXXWeb-Medium.ttf") format("truetype");
+}
+.headline{
+  font-family: "rheadline";
+}
+.showreel{
+  font-family: "rejoy";
+  font-weight: 100;
+}
+.p3{
+  font-family: "rejoylight";
+  font-weight: 100;
+}
+.p32{
+  font-family: "rejoylight";
+  
+}
+.p4{
+  font-family: "rejoylight";
+  font-weight: 200;
+}
